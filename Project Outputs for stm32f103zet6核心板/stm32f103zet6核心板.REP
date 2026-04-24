@@ -1,0 +1,340 @@
+*************************************************************
+FileName = stm32f103zet6ºËÐÄ°å.GBR
+AutoAperture = True
+*************************************************************
+Generating : Bottom Component Outline
+      File : stm32f103zet6ºËÐÄ°å.GM5
+
+    Adding Layer      : Bottom Component Outline
+
+
+Used DCodes :
+    D61
+*************************************************************
+
+*************************************************************
+Generating : Bottom Component Center
+      File : stm32f103zet6ºËÐÄ°å.GM3
+
+    Adding Layer      : Bottom Component Center
+
+
+Used DCodes :
+    D61
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 1
+      File : stm32f103zet6ºËÐÄ°å.GM1
+
+    Adding Layer      : Mechanical 1
+
+
+Used DCodes :
+    D11
+    D13
+*************************************************************
+
+*************************************************************
+Generating : Bottom Solder
+      File : stm32f103zet6ºËÐÄ°å.GBS
+
+    Adding Layer      : Bottom Solder
+
+    Adding Layer      : Bottom Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D24
+    D25
+    D26
+    D43
+    D44
+    D45
+    D46
+    D47
+    D48
+    D49
+    D50
+    D51
+*************************************************************
+
+*************************************************************
+Generating : Top Paste
+      File : stm32f103zet6ºËÐÄ°å.GTP
+
+    Adding Layer      : Top Paste
+
+    Adding Layer      : Top Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D14
+    D15
+    D16
+    D17
+    D18
+*************************************************************
+
+*************************************************************
+Generating : Drill Drawing
+      File : stm32f103zet6ºËÐÄ°å.GD1
+
+    Adding Drill Pair : Top Layer-Bottom Layer
+
+    Adding Layer      : Drill Drawing
+
+
+Used DCodes :
+    D64
+    D65
+*************************************************************
+
+*************************************************************
+Generating : Drill Guide
+      File : stm32f103zet6ºËÐÄ°å.GG1
+
+    Adding Drill Pair : Top Layer-Bottom Layer
+
+    Adding Layer      : Drill Guide
+
+
+Used DCodes :
+    D64
+*************************************************************
+
+*************************************************************
+Generating : Top Overlay
+      File : stm32f103zet6ºËÐÄ°å.GTO
+
+    Adding Layer      : Top Overlay
+
+
+Used DCodes :
+    D10
+    D11
+    D12
+    D13
+*************************************************************
+
+*************************************************************
+Generating : Top Pad Master
+      File : stm32f103zet6ºËÐÄ°å.GPT
+
+    Adding Layer      : Top Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D14
+    D15
+    D16
+    D17
+    D18
+    D27
+    D28
+    D29
+*************************************************************
+
+*************************************************************
+Generating : Bottom Paste
+      File : stm32f103zet6ºËÐÄ°å.GBP
+
+    Adding Layer      : Bottom Paste
+
+    Adding Layer      : Bottom Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D31
+    D32
+    D33
+    D34
+    D35
+    D37
+    D38
+    D39
+*************************************************************
+
+*************************************************************
+Generating : Bottom Designator
+      File : stm32f103zet6ºËÐÄ°å.GM8
+
+    Adding Layer      : Bottom Designator
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 6
+      File : stm32f103zet6ºËÐÄ°å.GM6
+
+    Adding Layer      : Mechanical 6
+
+
+Used DCodes :
+    D11
+    D62
+*************************************************************
+
+*************************************************************
+Generating : Top Solder
+      File : stm32f103zet6ºËÐÄ°å.GTS
+
+    Adding Layer      : Top Solder
+
+    Adding Layer      : Top Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D19
+    D20
+    D21
+    D22
+    D23
+    D24
+    D25
+    D26
+*************************************************************
+
+*************************************************************
+Generating : Top Layer
+      File : stm32f103zet6ºËÐÄ°å.GTL
+
+    Adding Layer      : Top Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D11
+    D14
+    D15
+    D16
+    D17
+    D18
+    D27
+    D28
+    D29
+    D30
+*************************************************************
+
+*************************************************************
+Generating : Bottom Layer
+      File : stm32f103zet6ºËÐÄ°å.GBL
+
+    Adding Layer      : Bottom Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D11
+    D27
+    D28
+    D29
+    D30
+    D31
+    D32
+    D33
+    D34
+    D35
+    D36
+    D37
+    D38
+    D39
+    D40
+    D41
+    D42
+*************************************************************
+
+*************************************************************
+Generating : Bottom Pad Master
+      File : stm32f103zet6ºËÐÄ°å.GPB
+
+    Adding Layer      : Bottom Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D27
+    D28
+    D29
+    D31
+    D32
+    D33
+    D34
+    D35
+    D36
+    D37
+    D38
+    D39
+*************************************************************
+
+*************************************************************
+Generating : Keep-Out Layer
+      File : stm32f103zet6ºËÐÄ°å.GKO
+
+    Adding Layer      : Keep-Out Layer
+
+
+Used DCodes :
+    D41
+*************************************************************
+
+*************************************************************
+Generating : Bottom Overlay
+      File : stm32f103zet6ºËÐÄ°å.GBO
+
+    Adding Layer      : Bottom Overlay
+
+
+Used DCodes :
+    D11
+    D12
+    D13
+    D52
+    D53
+    D54
+    D55
+    D56
+    D57
+    D58
+    D59
+    D60
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 15
+      File : stm32f103zet6ºËÐÄ°å.GM15
+
+    Adding Layer      : Mechanical 15
+
+
+Used DCodes :
+    D61
+    D64
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 13
+      File : stm32f103zet6ºËÐÄ°å.GM13
+
+    Adding Layer      : Mechanical 13
+
+
+Used DCodes :
+    D63
+*************************************************************
+

@@ -1,0 +1,12 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [stm32f103zet6ºËÐÄ°å.PrjPcb]
+   Generated File[stm32f103zet6ºËÐÄ°å.TXT]
+   Generated File[stm32f103zet6ºËÐÄ°å.LDP]
+   Generated File[stm32f103zet6ºËÐÄ°å.DRR]
+
+
+Files Generated   : 3
+Documents Printed : 0
+
+Finished Output Generation At 20:29:16 On 2024-01-27
